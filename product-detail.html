@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eternal Diamond Ring | LuxeGems</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Bar & Navigation (Same as index.html) -->
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="weather-info">
+                <span id="temperature">27°C</span>
+                <span id="location">BNG</span>
+                <span id="time">09:55 AM</span>
+            </div>
+            <div class="top-links">
+                <a href="#">Track Order</a>
+                <a href="#">Wishlist</a>
+                <a href="#">Help</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">LuxeGems</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+                            Store
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="store.html">All Products</a></li>
+                            <li><a class="dropdown-item" href="#">Rings</a></li>
+                            <li><a class="dropdown-item" href="#">Necklaces</a></li>
+                            <li><a class="dropdown-item" href="#">Earrings</a></li>
+                            <li><a class="dropdown-item" href="#">Bracelets</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="navbar-actions">
+                    <a href="#" class="search-btn"><i class="fas fa-search"></i></a>
+                    <a href="account.html" class="account-btn"><i class="fas fa-user"></i></a>
+                    <a href="cart.html" class="cart-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail -->
+    <section class="product-detail py-5">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="store.html">Store</a></li>
+                    <li class="breadcrumb-item"><a href="#">Rings</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Eternal Diamond Ring</li>
+                </ol>
+            </nav>
+
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="product-gallery">
+                        <div class="main-image mb-3">
+                            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Eternal Diamond Ring" class="img-fluid">
+                        </div>
+                        <div class="thumbnail-images d-flex">
+                            <div class="thumb me-2">
+                                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Thumb 1" class="img-fluid">
+                            </div>
+                            <div class="thumb me-2">
+                                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Thumb 2" class="img-fluid">
+                            </div>
+                            <div class="thumb">
+                                <img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Thumb 3" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="product-info">
+                        <h1 class="product-title">Eternal Diamond Ring</h1>
+                        <p class="product-price">$1,250.00</p>
+                        <div class="product-rating mb-3">
+                            <span class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </span>
+                            <span class="rating-text">(24 reviews)</span>
+                        </div>
+                        <p class="product-description">
+                            The Eternal Diamond Ring features a brilliant 1-carat center diamond surrounded by smaller diamonds in a classic solitaire setting. Crafted in 18k white gold, this timeless piece symbolizes eternal love and commitment.
+                        </p>
+
+                        <div class="product-options mb-4">
+                            <div class="option-group mb-3">
+                                <label class="form-label">Size</label>
+                                <select class="form-select">
+                                    <option>Select Size</option>
+                                    <option>Size 5</option>
+                                    <option>Size 6</option>
+                                    <option>Size 7</option>
+                                    <option>Size 8</option>
+                                    <option>Size 9</option>
+                                </select>
+                            </div>
+                            <div class="option-group mb-3">
+                                <label class="form-label">Metal</label>
+                                <select class="form-select">
+                                    <option>18k White Gold</option>
+                                    <option>18k Yellow Gold</option>
+                                    <option>Platinum</option>
+                                </select>
+                            </div>
+                            <div class="option-group mb-3">
+                                <label class="form-label">Quantity</label>
+                                <div class="quantity-controls d-flex align-items-center">
+                                    <button class="btn btn-outline-secondary">-</button>
+                                    <input type="number" class="form-control mx-2 text-center" value="1" min="1" style="width: 80px;">
+                                    <button class="btn btn-outline-secondary">+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-actions">
+                            <button class="btn btn-primary me-3 add-to-cart" 
+                                    data-id="1" 
+                                    data-name="Eternal Diamond Ring" 
+                                    data-price="1250.00" 
+                                    data-image="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80">
+                                Add to Cart
+                            </button>
+                            <button class="btn btn-outline">Add to Wishlist</button>
+                        </div>
+
+                        <div class="product-meta mt-4">
+                            <div class="meta-item">
+                                <strong>SKU:</strong> LGR-001
+                            </div>
+                            <div class="meta-item">
+                                <strong>Category:</strong> Rings, Wedding Collection
+                            </div>
+                            <div class="meta-item">
+                                <strong>Tags:</strong> diamond, engagement, wedding, luxury
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="product-tabs mt-5">
+                <ul class="nav nav-tabs" id="productTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="description-tab" data-bs-toggle="tab" data-bs-target="#description" type="button" role="tab">Description</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="specifications-tab" data-bs-toggle="tab" data-bs-target="#specifications" type="button" role="tab">Specifications</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews" type="button" role="tab">Reviews (24)</button>
+                    </li>
+                </ul>
+                <div class="tab-content p-4 border border-top-0" id="productTabsContent">
+                    <div class="tab-pane fade show active" id="description" role="tabpanel">
+                        <h4>Product Description</h4>
+                        <p>The Eternal Diamond Ring is a masterpiece of jewelry craftsmanship. Featuring a brilliant 1-carat center diamond with excellent cut, color, and clarity, this ring is designed to capture and reflect light in the most beautiful way.</p>
+                        <p>Set in 18k white gold, the band is polished to a mirror finish and features smaller diamonds along the shoulders for added sparkle. The classic six-prong setting ensures the center stone is secure while allowing maximum light exposure.</p>
+                        <p>This ring comes with a lifetime warranty and certificate of authenticity from the Gemological Institute of America (GIA).</p>
+                    </div>
+                    <div class="tab-pane fade" id="specifications" role="tabpanel">
+                        <h4>Product Specifications</h4>
+                        <table class="table">
+                            <tr>
+                                <td><strong>Center Stone</strong></td>
+                                <td>1-carat Brilliant Cut Diamond</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Metal</strong></td>
+                                <td>18k White Gold</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Accent Stones</strong></td>
+                                <td>0.25ct total weight of smaller diamonds</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Setting</strong></td>
+                                <td>Six-prong solitaire</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ring Width</strong></td>
+                                <td>2mm at the band, 6mm at the head</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Certificate</strong></td>
+                                <td>GIA Certified</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="tab-pane fade" id="reviews" role="tabpanel">
+                        <h4>Customer Reviews</h4>
+                        <div class="review">
+                            <div class="review-header d-flex justify-content-between">
+                                <strong>Sarah Johnson</strong>
+                                <span class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </span>
+                            </div>
+                            <p class="review-text">Absolutely stunning! The ring exceeded my expectations. The diamond sparkles beautifully and the craftsmanship is exceptional.</p>
+                            <small class="text-muted">Posted on March 15, 2025</small>
+                        </div>
+                        <!-- More reviews would go here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="footer-brand">LuxeGems</h3>
+                    <p class="footer-text">Crafting timeless jewelry pieces since 1995. Our commitment to quality and elegance defines every creation.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="store.html">Store</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h4 class="footer-title">Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Jewelry Street, BNG</li>
+                        <li><i class="fas fa-phone"></i> +1 234 567 8900</li>
+                        <li><i class="fas fa-envelope"></i> info@luxegems.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2025 LuxeGems. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
